@@ -1,24 +1,35 @@
-# Amazon Product Analysis
+# 📦 Amazon Product Analysis
 
 ## 📌 Project Overview
 
 An end-to-end Amazon Product Analysis project using **Power Query, SQL, Python, and Power BI**.
 
-The project focuses on product categories, pricing, discounts, ratings, and customer savings to identify useful business insights.
+The project focuses on **product categories, pricing, discounts, ratings, and customer savings** to identify useful business insights and opportunities for better pricing, promotions, and product categorization.
+
+## 🎯 Business Objectives
+
+This project aims to answer questions such as:
+
+- Which product categories have the most products?
+- Which categories have the highest ratings?
+- Which products/categories receive the highest discounts?
+- Which categories generate the highest customer savings?
+- Which categories have the highest average discounted prices?
+- Where are data-quality or product-categorization issues present?
 
 ## 🛠️ Tools & Technologies
 
-- Excel / Power Query
-- SQL
-- Python
-- Pandas
-- Matplotlib
-- Power BI
-- DAX
+- **Excel / Power Query** — Data cleaning and transformation
+- **SQL** — Data analysis and business queries
+- **Python** — EDA and visualization
+- **Pandas** — Data manipulation
+- **Matplotlib** — Data visualization
+- **Power BI** — Interactive dashboard
+- **DAX** — Measures and calculations
 
 ## 🔄 Project Workflow
 
-Raw Data → Power Query Cleaning → SQL Analysis → Python Analysis → Power BI Dashboard → Insights
+**Raw Data → Power Query Cleaning → SQL Analysis → Python Analysis → Power BI Dashboard → Business Insights**
 
 ## 🧹 Data Cleaning
 
@@ -50,7 +61,7 @@ SQL was used to analyze:
 
 ## 🐍 Python Analysis
 
-Python was used with Pandas and Matplotlib for:
+Python with **Pandas and Matplotlib** was used for:
 
 - Exploratory Data Analysis
 - Category analysis
@@ -71,6 +82,10 @@ The Power BI dashboard provides an interactive view of:
 - Customer savings
 - Category performance
 
+### Dashboard Preview
+
+![Amazon Product Analysis Dashboard](Dashboard_screenshot.png)
+
 ## 📊 Key Insights
 
 - **Cables** was the largest product category with **190 products**, followed by **Unknown (150)** and **Smartphones (68)**.
@@ -88,13 +103,9 @@ The Power BI dashboard provides an interactive view of:
 ## 💡 Business Recommendations
 
 - Focus on high-performing categories such as **Smartphones and SmartTelevisions**.
-
 - Review categories with extremely high discounts, especially **CableConnectionProtectors**, to ensure discounts remain profitable.
-
 - Promote highly rated categories to improve customer confidence and product visibility.
-
 - Use different pricing and promotional strategies for high-value categories such as **Split-SystemAirConditioners and SmartTelevisions**.
-
 - Improve product categorization to reduce the number of **Unknown** products and improve future analysis.
 
 ## 📁 Project Files
@@ -111,3 +122,7 @@ The Power BI dashboard provides an interactive view of:
 ## 🎯 Conclusion
 
 This project demonstrates an end-to-end data analytics workflow, from **data cleaning and SQL analysis to Python-based analysis and Power BI visualization**, with a focus on converting raw product data into meaningful business insights.
+
+## 🔗 Project Repository
+
+[View the complete project on GitHub](https://github.com/KaranNegi0909/Amazon-Product-Analysis)
